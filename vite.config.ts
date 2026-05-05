@@ -7,8 +7,8 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, '.', '');
 
   return {
-    // ⚠️ IMPORTANT: replace with your repo name
-    base: '/YOUR_REPO_NAME/',
+    // The fixed base path for your specific GitHub repository
+    base: '/Med_web_Interactions/',
 
     plugins: [react(), tailwindcss()],
 
